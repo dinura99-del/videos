@@ -1,0 +1,8 @@
+{
+  "name": "Made by Mia — Wi-Fi Sensing Edit",
+  "description": "Screening room and 1080x1920 editorial MP4 export for Made by Mia's 30-second Wi-Fi sensing short.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
