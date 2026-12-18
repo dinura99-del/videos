@@ -1,0 +1,655 @@
+{
+  "Scene_01_-_Opening_Hook_12a6e8d5.mp3": [
+    {
+      "start": 0,
+      "end": 2.2,
+      "label": "8:00 AM, you make a list."
+    },
+    {
+      "start": 2.2,
+      "end": 6,
+      "label": "7 things, clear, simple, doable."
+    },
+    {
+      "start": 6,
+      "end": 8.9,
+      "label": "By 9:00 at night, you've ticked off six of them."
+    },
+    {
+      "start": 8.9,
+      "end": 11.9,
+      "label": "So, why does the list now have 11?"
+    },
+    {
+      "start": 11.9,
+      "end": 16.6,
+      "label": "You didn't waste the day, you worked, and somehow, the list grew."
+    },
+    {
+      "start": 16.6,
+      "end": 19.5,
+      "label": "Here's the thing, that's not a you problem."
+    },
+    {
+      "start": 19.5,
+      "end": 26.2,
+      "label": "There are three hidden forces behind it, and the third one is the strangest, because it's the list itself."
+    },
+    {
+      "start": 26.2,
+      "end": 35,
+      "label": "And at the end, I'll show you one small thing to do before bed, tested in a sleep lab, that makes an unfinished list feel a lot lighter."
+    }
+  ],
+  "Scene_02_-_Story_Setup_b534d0da.mp3": [
+    {
+      "start": 0,
+      "end": 0.5,
+      "text": "Student,",
+      "emphasis": "Student,"
+    },
+    {
+      "start": 0.5,
+      "end": 1.1,
+      "text": "freelancer,",
+      "emphasis": "freelancer,"
+    },
+    {
+      "start": 1.1,
+      "end": 1.7,
+      "text": "small business",
+      "emphasis": "small business"
+    },
+    {
+      "start": 1.7,
+      "end": 2.2,
+      "text": "owner,",
+      "emphasis": "owner,"
+    },
+    {
+      "start": 2.3,
+      "end": 5,
+      "text": "or the person who keeps a whole household running.",
+      "emphasis": "running."
+    },
+    {
+      "start": 5.4,
+      "end": 7,
+      "text": "You know this feeling.",
+      "emphasis": "feeling."
+    },
+    {
+      "start": 7,
+      "end": 10.3,
+      "text": "You finish one thing, and three more show up behind it.",
+      "emphasis": "behind it."
+    },
+    {
+      "start": 10.7,
+      "end": 11.2,
+      "text": "Most",
+      "emphasis": "Most"
+    },
+    {
+      "start": 11.2,
+      "end": 11.6,
+      "text": "advice",
+      "emphasis": "advice"
+    },
+    {
+      "start": 11.6,
+      "end": 12,
+      "text": "says,",
+      "emphasis": "says,"
+    },
+    {
+      "start": 12.2,
+      "end": 12.9,
+      "text": "get faster,",
+      "emphasis": "faster,"
+    },
+    {
+      "start": 13,
+      "end": 13.8,
+      "text": "get organized,",
+      "emphasis": "organized,"
+    },
+    {
+      "start": 13.9,
+      "end": 14.8,
+      "text": "get a better app.",
+      "emphasis": "app."
+    },
+    {
+      "start": 15.3,
+      "end": 17.8,
+      "text": "But what if speed is part of the problem?",
+      "emphasis": "problem?"
+    },
+    {
+      "start": 18.2,
+      "end": 21,
+      "text": "To see why, let's start inside your head.",
+      "emphasis": "head."
+    },
+    {
+      "start": 21.3,
+      "end": 24.6,
+      "text": "In a cafe in Berlin, about a hundred years ago,",
+      "emphasis": "ago,"
+    }
+  ],
+  "Scene_03_-_The_Waiter_c865787e.mp3": [
+    {
+      "start": 0,
+      "end": 4.9,
+      "text": "The story goes that a psychologist named Kurt Lewin noticed something odd about a waiter."
+    },
+    {
+      "start": 5,
+      "end": 9.3,
+      "text": "He could remember long, messy orders without writing anything down."
+    },
+    {
+      "start": 9.4,
+      "end": 14.1,
+      "text": "But once the bill was paid, gone, he couldn't recall a thing."
+    },
+    {
+      "start": 14.1,
+      "end": 18.7,
+      "text": "Lewin's student, Bluma Zeigarnik turned that into an experiment."
+    },
+    {
+      "start": 18.8,
+      "end": 22.9,
+      "text": "She gave people small tasks and stopped some of them halfway."
+    },
+    {
+      "start": 23,
+      "end": 27.2,
+      "text": "Later, people seemed to remember the unfinished ones better."
+    },
+    {
+      "start": 27.3,
+      "end": 29.8,
+      "text": "That became known as the Zeigarnik effect."
+    },
+    {
+      "start": 29.9,
+      "end": 36.2,
+      "text": "The idea that an unfinished task stays open in your mind like a browser tab you can't close."
+    },
+    {
+      "start": 36.2,
+      "end": 40.5,
+      "text": "You've probably heard that version, but here's the part most people skip."
+    }
+  ],
+  "Scene_04_-_The_Twist_3e688bc6.mp3": [
+    {
+      "start": 0,
+      "end": 2.1,
+      "text": "In 2025,"
+    },
+    {
+      "start": 2.1,
+      "end": 7.42,
+      "text": "two researchers pulled together decades of these studies to check if the effect really holds up."
+    },
+    {
+      "start": 7.42,
+      "end": 8.78,
+      "text": "And the memory part?"
+    },
+    {
+      "start": 9.18,
+      "end": 10.36,
+      "text": "Mostly didn't."
+    },
+    {
+      "start": 10.36,
+      "end": 11.46,
+      "text": "But something else did."
+    },
+    {
+      "start": 11.46,
+      "end": 19.34,
+      "text": "When people were interrupted and later got the chance, they went back to the unfinished task about two-thirds of the time."
+    },
+    {
+      "start": 19.34,
+      "end": 21.68,
+      "text": "That's called the Zeigarnik effect."
+    },
+    {
+      "start": 21.68,
+      "end": 25.18,
+      "text": "Not a better memory, a pull, an itch to close the loop."
+    },
+    {
+      "start": 25.18,
+      "end": 27.28,
+      "text": "And that itch has a cost."
+    },
+    {
+      "start": 27.28,
+      "end": 33.78,
+      "text": "Other research found that an unfinished goal keeps popping into your head while you're doing something else."
+    },
+    {
+      "start": 33.78,
+      "end": 37.8,
+      "text": "And it drags down how well you do the thing in front of you."
+    },
+    {
+      "start": 37.8,
+      "end": 44.52,
+      "text": "But when people made a specific plan, deciding when and how they deal with it, those thoughts faded."
+    },
+    {
+      "start": 44.52,
+      "end": 47.46,
+      "text": "They didn't have to finish the task."
+    },
+    {
+      "start": 47.46,
+      "end": 49.32,
+      "text": "They just had to decide."
+    },
+    {
+      "start": 49.32,
+      "end": 51.68,
+      "text": "Keep that in mind, we'll need it later."
+    }
+  ],
+  "Scene_05_-_Bridge_59d39fab.mp3": [
+    {
+      "start": 0,
+      "end": 1.5,
+      "label": "Now, look at your list again.",
+      "emphasis": null
+    },
+    {
+      "start": 1.5,
+      "end": 7.39,
+      "label": "Every line is a small itch, 11 lines, 11 little tugs on your attention.",
+      "emphasis": null
+    },
+    {
+      "start": 7.39,
+      "end": 11.459,
+      "label": "And the tools we use to fix that, that's Force number two.",
+      "emphasis": null
+    }
+  ],
+  "Scene_06_-_Productivity_Tools_Trap_ef2ce99b.mp3": [
+    {
+      "start": 0,
+      "end": 6.2,
+      "text": "When washing machines and vacuum cleaners arrived in homes, everyone expected housework to shrink."
+    },
+    {
+      "start": 6.3,
+      "end": 10,
+      "text": "But historian Ruth Schwartz Cowen found it often didn't."
+    },
+    {
+      "start": 10,
+      "end": 15.5,
+      "text": "Standards went up instead; clothes got washed after one wear, not one week."
+    },
+    {
+      "start": 15.6,
+      "end": 19.1,
+      "text": "The machines made work easier, so we did more of it."
+    },
+    {
+      "start": 19.1,
+      "end": 21.6,
+      "text": "Our digital tools do the same thing."
+    },
+    {
+      "start": 21.7,
+      "end": 24.5,
+      "text": "The writer Oliver Burkman noticed it with email."
+    },
+    {
+      "start": 24.5,
+      "end": 28.8,
+      "text": "The faster he replied, the faster the replies came back."
+    },
+    {
+      "start": 28.8,
+      "end": 33.3,
+      "text": "A clean inbox didn't buy him free time, it just filled up faster."
+    },
+    {
+      "start": 33.4,
+      "end": 35.5,
+      "text": "He calls it the efficiency trap."
+    },
+    {
+      "start": 35.6,
+      "end": 38.8,
+      "text": "And AI, it can be genuinely useful."
+    },
+    {
+      "start": 38.9,
+      "end": 47.3,
+      "text": "But in one 2025 study, experienced software developers felt about 20% faster with AI tools."
+    },
+    {
+      "start": 47.4,
+      "end": 50.8,
+      "text": "While the clock showed they were about 19% slower."
+    },
+    {
+      "start": 50.9,
+      "end": 53.6,
+      "text": "One study, one kind of work."
+    },
+    {
+      "start": 53.6,
+      "end": 58.7,
+      "text": "But it shows how easily feeling productive and being productive can drift apart."
+    },
+    {
+      "start": 58.8,
+      "end": 60.1,
+      "text": "The tools speed us up."
+    },
+    {
+      "start": 60.1,
+      "end": 62.4,
+      "text": "Then the work speeds up to match."
+    }
+  ],
+  "Scene_07_-_Parkinsons_Law_71635c89.mp3": [
+    {
+      "start": 0,
+      "end": 2.22,
+      "label": "So maybe we just need more time?"
+    },
+    {
+      "start": 3.03,
+      "end": 15.65,
+      "label": "In 1955, a historian named Cyril Northcote Parkinson wrote a playful essay that opens with one famous line."
+    },
+    {
+      "start": 16.03,
+      "end": 31.06,
+      "label": "Work expands so as to fill the time available for its completion: his example, an elderly lady who spends an entire day sending one postcard, an hour to find the card, another to find her glasses, half an hour for the address, and 20 minutes deciding whether to take an umbrella to the postbox."
+    },
+    {
+      "start": 31.39,
+      "end": 32.96,
+      "label": "We're also bad at guessing."
+    },
+    {
+      "start": 33.36,
+      "end": 38.45,
+      "label": "In one classic study, students expected to finish their thesis in about 34 days."
+    },
+    {
+      "start": 38.74,
+      "end": 40.54,
+      "label": "It took them about 55."
+    },
+    {
+      "start": 40.85,
+      "end": 43.43,
+      "label": "Even their worst-case guesses were too short."
+    },
+    {
+      "start": 43.76,
+      "end": 45.47,
+      "label": "So more time doesn't fix it."
+    },
+    {
+      "start": 46.21,
+      "end": 48.65,
+      "label": "Because time was never the real problem."
+    }
+  ],
+  "Scene_08_-_Your_Day_in_Slivers_a8047893.mp3": [
+    {
+      "start": 0,
+      "end": 4.3,
+      "text": "Think of your day as 24 hours, and it looks like plenty.",
+      "emphasis": null
+    },
+    {
+      "start": 4.4,
+      "end": 7.7,
+      "text": "Think of it as attention, and it looks very different.",
+      "emphasis": null
+    },
+    {
+      "start": 7.8,
+      "end": 14.4,
+      "text": "Psychologist Gloria Mark has spent years measuring how long people stay on one screen before switching.",
+      "emphasis": null
+    },
+    {
+      "start": 14.5,
+      "end": 22.2,
+      "text": "In the early 2000s, it was about two and a half minutes, in her recent studies, about 47 seconds.",
+      "emphasis": null
+    },
+    {
+      "start": 22.3,
+      "end": 34,
+      "text": "Microsoft's own data found that people using its work apps get a meeting, an email or a chat about every two minutes during the core workday, and every switch leaves something behind.",
+      "emphasis": null
+    },
+    {
+      "start": 34.1,
+      "end": 37.8,
+      "text": "Researcher Sophie Leroy calls it attention residue.",
+      "emphasis": null
+    },
+    {
+      "start": 37.9,
+      "end": 43.3,
+      "text": "Part of your mind stays stuck on the last task, especially if you left it unfinished.",
+      "emphasis": null
+    },
+    {
+      "start": 43.4,
+      "end": 45.8,
+      "text": "So you never fully arrive at the next one.",
+      "emphasis": null
+    },
+    {
+      "start": 45.9,
+      "end": 48,
+      "text": "Your day doesn't run out of hours.",
+      "emphasis": null
+    },
+    {
+      "start": 48.1,
+      "end": 51.3,
+      "text": "It runs out of whole pieces of attention.",
+      "emphasis": null
+    }
+  ],
+  "Scene_09_-_Climax_Force_Three_29e81966.mp3": [
+    {
+      "start": 0,
+      "end": 0.06,
+      "text": ""
+    },
+    {
+      "start": 0.06,
+      "end": 3.44,
+      "text": "Which brings us to the third force, the list itself."
+    },
+    {
+      "start": 3.74,
+      "end": 6.34,
+      "text": "We treat a to-do list like a container."
+    },
+    {
+      "start": 6.6,
+      "end": 10.96,
+      "text": "Tasks go in, tasks come out, and one day it's empty."
+    },
+    {
+      "start": 11.26,
+      "end": 14.54,
+      "text": "But a list isn't really a record of what you have to do."
+    },
+    {
+      "start": 14.78,
+      "end": 21.66,
+      "text": "It's a record of what you've noticed, a shelf to fix, a course to take, a friend you meant to call back."
+    },
+    {
+      "start": 21.8,
+      "end": 25.56,
+      "text": "And the more you pay attention to your own life, the more you notice."
+    },
+    {
+      "start": 25.8,
+      "end": 27.24,
+      "text": "Noticing never ends."
+    },
+    {
+      "start": 27.56,
+      "end": 28.52,
+      "text": "Your time does."
+    },
+    {
+      "start": 28.98,
+      "end": 32.74,
+      "text": "If you live to 80, that's roughly 4,000 weeks."
+    },
+    {
+      "start": 32.9,
+      "end": 35.84,
+      "text": "So, the list was never going to hit zero."
+    },
+    {
+      "start": 36.14,
+      "end": 41.02,
+      "text": "Not because you're failing, but because finish everything was never possible for anyone."
+    },
+    {
+      "start": 41.34,
+      "end": 43.68,
+      "text": "The real skill isn't finishing."
+    },
+    {
+      "start": 44.52,
+      "end": 46.16,
+      "text": "It's choosing."
+    }
+  ],
+  "Scene_10_-_A_Different_Way_e53d3575.mp3": [
+    {
+      "start": 0,
+      "end": 4.14,
+      "text": "So, what does choosing look like on an ordinary Tuesday?",
+      "emphasis": null
+    },
+    {
+      "start": 4.14,
+      "end": 7.37,
+      "text": "One: pick a single thing that matters today.",
+      "emphasis": null
+    },
+    {
+      "start": 7.37,
+      "end": 12.63,
+      "text": "Researcher Teresa Amabile studied nearly 12,000 daily work diaries.",
+      "emphasis": null
+    },
+    {
+      "start": 12.63,
+      "end": 22.86,
+      "text": "The biggest lift to people's mood and motivation came from making progress on meaningful work, not finishing everything—progress on something that matters.",
+      "emphasis": null
+    },
+    {
+      "start": 22.86,
+      "end": 24.3,
+      "text": "Two: be suspicious of urgency.",
+      "emphasis": null
+    },
+    {
+      "start": 24.3,
+      "end": 33.72,
+      "text": "Studies show we often pick the task with a ticking clock over a more important one, even when the important one pays off more.",
+      "emphasis": null
+    },
+    {
+      "start": 33.72,
+      "end": 35.61,
+      "text": "Three: guard your attention.",
+      "emphasis": null
+    },
+    {
+      "start": 35.61,
+      "end": 41.05,
+      "text": "In one study, people who checked email just three times a day felt less stressed.",
+      "emphasis": null
+    },
+    {
+      "start": 41.05,
+      "end": 57.57,
+      "text": "And four: the thing I promised at the start, before bed, write tomorrow's to-do list, and make it specific; in a sleep lab study, people who did this for 5 minutes fell asleep about 9 minutes faster than people who wrote about what they'd already done.",
+      "emphasis": null
+    },
+    {
+      "start": 57.57,
+      "end": 64.91,
+      "text": "It's the same idea from earlier, you don't have to close every loop tonight; you just have to tell your brain where it's parked.",
+      "emphasis": null
+    }
+  ],
+  "Scene_11_-_The_Ending_7a4cbffa.mp3": [
+    {
+      "start": 0,
+      "end": 2.6,
+      "text": "Your list will probably never be empty.",
+      "emphasis": null
+    },
+    {
+      "start": 2.8,
+      "end": 4.5,
+      "text": "And honestly, that's a good sign.",
+      "emphasis": null
+    },
+    {
+      "start": 4.5,
+      "end": 8.7,
+      "text": "It means your life holds more possibilities than time.",
+      "emphasis": null
+    },
+    {
+      "start": 8.9,
+      "end": 12.1,
+      "text": "So tonight, don't ask, did I finish everything?",
+      "emphasis": null
+    },
+    {
+      "start": 12.3,
+      "end": 16,
+      "text": "Ask, did I spend today on something I'd choose again?",
+      "emphasis": null
+    },
+    {
+      "start": 16.2,
+      "end": 17.6,
+      "text": "If the answer is yes,",
+      "emphasis": null
+    },
+    {
+      "start": 18.2,
+      "end": 21.6,
+      "text": "That was a good day, even with 11 things left.",
+      "emphasis": null
+    }
+  ]
+}

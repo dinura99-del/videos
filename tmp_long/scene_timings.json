@@ -1,0 +1,93 @@
+{
+  "totalDur": 465,
+  "scenes": [
+    {
+      "scene": 1,
+      "name": "Scene_01_-_Opening_Hook_12a6e8d5.mp3",
+      "start": 0,
+      "end": 35.0621,
+      "dur": 35.0621,
+      "slotEnd": 35.4421
+    },
+    {
+      "scene": 2,
+      "name": "Scene_02_-_Story_Setup_b534d0da.mp3",
+      "start": 35.4421,
+      "end": 60.1018,
+      "dur": 24.6596,
+      "slotEnd": 60.4418
+    },
+    {
+      "scene": 3,
+      "name": "Scene_03_-_The_Waiter_c865787e.mp3",
+      "start": 60.4417,
+      "end": 101.1696,
+      "dur": 40.7278,
+      "slotEnd": 101.5496
+    },
+    {
+      "scene": 4,
+      "name": "Scene_04_-_The_Twist_3e688bc6.mp3",
+      "start": 101.5496,
+      "end": 153.3765,
+      "dur": 51.8269,
+      "slotEnd": 153.7165
+    },
+    {
+      "scene": 5,
+      "name": "Scene_05_-_Bridge_59d39fab.mp3",
+      "start": 153.7165,
+      "end": 165.8373,
+      "dur": 12.1208,
+      "slotEnd": 166.1973
+    },
+    {
+      "scene": 6,
+      "name": "Scene_06_-_Productivity_Tools_Trap_ef2ce99b.mp3",
+      "start": 166.1973,
+      "end": 229.077,
+      "dur": 62.8796,
+      "slotEnd": 229.417
+    },
+    {
+      "scene": 7,
+      "name": "Scene_07_-_Parkinsons_Law_71635c89.mp3",
+      "start": 229.417,
+      "end": 278.086,
+      "dur": 48.669,
+      "slotEnd": 278.466
+    },
+    {
+      "scene": 8,
+      "name": "Scene_08_-_Your_Day_in_Slivers_a8047893.mp3",
+      "start": 278.466,
+      "end": 329.7356,
+      "dur": 51.2697,
+      "slotEnd": 330.2156
+    },
+    {
+      "scene": 9,
+      "name": "Scene_09_-_Climax_Force_Three_29e81966.mp3",
+      "start": 330.2156,
+      "end": 376.4698,
+      "dur": 46.2541,
+      "slotEnd": 376.9498
+    },
+    {
+      "scene": 10,
+      "name": "Scene_10_-_A_Different_Way_e53d3575.mp3",
+      "start": 376.9498,
+      "end": 442.105,
+      "dur": 65.1552,
+      "slotEnd": 442.555
+    },
+    {
+      "scene": 11,
+      "name": "Scene_11_-_The_Ending_7a4cbffa.mp3",
+      "start": 442.555,
+      "end": 464.2889,
+      "dur": 21.7339,
+      "slotEnd": 465
+    }
+  ]
+}

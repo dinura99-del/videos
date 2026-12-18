@@ -94,6 +94,13 @@ const ALLOWED_FILES: Record<string, { relPaths: string[]; downloadName: string }
     ],
     downloadName: 'made-by-mia-why-your-todolist-grows-1920x1080.mp4',
   },
+  robot: {
+    relPaths: [
+      'public/assets/made_by_mia_robot_final.mp4',
+      '.aistudio/artifacts/brain/5ad77e6f-c056-4f13-82ad-8d18d1b3d288/made_by_mia_robot_final.mp4',
+    ],
+    downloadName: 'made-by-mia-im-not-a-robot-1080x1920.mp4',
+  },
 };
 
 function resolveAllowedFile(key: string) {
